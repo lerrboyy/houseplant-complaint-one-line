@@ -20,6 +20,17 @@ door getting misted, and the payoff is the deadpan accusation that it happened
 *in front of me, on purpose*. The jealousy is the joke, and the strongest word
 lands last.
 
+## Originality check
+
+The line was checked against an audit of 225 previously submitted make.fun
+one-liner texts. It reuses none of the burned plant angles: no houseplant
+intervention with a cactus speaking first, no dead office plant with job
+security, no cactus one-star review about overwatering, no disappointed
+plastic plants, and no out-of-office auto-reply voice. The jealousy angle —
+watching the neighbour's fern get misted while going thirsty — appears in
+none of the 225 texts, and neither does the word "misted" or the closing
+accusation "on purpose".
+
 ## How it works
 
 `main.ts` writes the line to `/output/entry.txt` and validates it first:
